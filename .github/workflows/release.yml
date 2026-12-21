@@ -25,7 +25,7 @@ jobs:
         uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
         with:
           egress-policy: audit # TODO: switch to 'block' once the audited egress list is reviewed
-          disable-sudo: true
+          disable-sudo-and-containers: true
 
       # The version-sync commit has to reach main directly, which the branch ruleset
       # forbids. The releaser app is a bypass actor on that ruleset, so the push must
